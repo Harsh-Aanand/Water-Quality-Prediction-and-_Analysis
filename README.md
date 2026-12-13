@@ -4,7 +4,8 @@ Using machine learning to predict water potability helps students understand how
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-ML%20Pipeline-orange?logo=scikit-learn)
 ![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas)
-An end-to-end supervised machine learning project for analyzing physicochemical water quality measurements and predicting drinking water **Potability** (`0` = Non-Potable, `1` = Potable), developed under the **VOIS AICTE Batch 2 (2026–2027)** program.
+
+An end-to-end supervised machine learning project for analyzing physicochemical water quality measurements and predicting drinking water **Potability** (`0` = Non-Potable, `1` = Potable).
 
 ---
 
